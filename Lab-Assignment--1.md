@@ -102,21 +102,40 @@ $scope.getResult = function () {
      }
 }
 ```
-#### 3. [To Design About and Contact Page]()
-* About page : Description about the project.
-* Contact page : To display team information and link github lab assignment repository.
-#### 4. [User Interface]()
-To make a good design of the HTML pages using CSS3, JQuery etc.
-#### 5. [Quality Check]()
-Do quality check on JavaScript codes using JSLint tool.
-#### 6. [To Create GitHub Repository]()
-* Create a repository as "CS5551_teamname_labassignments".
-* Create two directories in github as Source and Documentation.
-#### 7. [Create ZenHub Tool Account]()
-Create a board and make the project into three iterations, make at least 5 tasks and show the analytics graph.
-#### 8. [Create Wiki page]()
-#### 9. [Creatly Tool]()
+#### 3. To Design About and Contact Page
+##### Contact Page
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_1.png)
+#### 4. User Interface
+We have made a good design of the HTML pages using CSS3.
+#### 5. Quality Check
+We did quality check on JavaScript codes using [JSLint tool](http://jslint.com/).
+#### 6. To Create GitHub Repository
+* Created a repository as ["CS5551_Team_4_2_LabAssignments"](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments).
+* Created two directories in github as [Source](CS5551_Team_4_2_LabAssignments/source) and [Documentation](CS5551_Team_4_2_LabAssignments/documentation).
+#### 7. ZenHub Tool 
+##### Zenhub Board
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_board.png)
+##### Zenhub Increments
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_increments.png)
+##### Zenhub Issues
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_issues.png)
+##### Zenhub Analytic Graph
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/analytic_graph.png)
+#### 8. Create Wiki page
+Create wiki page in our repository.
+#### 9. Creatly Tool
+Created a class diagram for school library system using Creatly tool.
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/analytic_graph.png)
 
-
-
+### Contribution By
+#### Rahul Reddy Yerva
+* Created Login page (using OAuth client) and Register Page (using HTML 5 storage)
+* JavaScript Quality Check
+* Class diagram for school management system
+#### Kavin Kumar Arumugam
+* Created Home Page (a Mashup web page using knowledge service)
+* Designed About and Contact Page
+* Wiki page creation and documentation
+* Integration of over all application
+ 
 
