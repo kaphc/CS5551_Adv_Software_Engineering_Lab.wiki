@@ -126,7 +126,8 @@ Create wiki page in our repository.
 #### 9. Creatly Tool
 Created a class diagram for school library system using Creatly tool.
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/analytic_graph.png)
-
+### Video
+Link to code execution - [here](https://youtu.be/SfgyHOpP70A)
 ### Contribution By
 #### Rahul Reddy Yerva
 * Created Login page (using OAuth client) and Register Page (using HTML 5 storage)
