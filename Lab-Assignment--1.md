@@ -8,20 +8,20 @@
 * Name : Kavin Kumar Arumugam
 * Class id : 63
 ### Objective
-1. [To Create Login (using OAuth client) and Register Page (using HTML 5 storage)](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#oauth-login)
-2. [To Create Home Page (a Mashup web page using knowledge service)]()
-3. [To Design About and Contact Page]()
-4. [Good User Interface]()
-5. [Do Quality Check]()
-6. [To Create GitHub Repository]()
-7. [Use ZenHub for issues and icrements]()
-8. [Create Wiki page]()
-9. [design a class diagram]()
+1. [To Create Login (using OAuth client) and Register Page (using HTML 5 storage)](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#1-login-and-register-page)
+2. [To Create Home Page (a Mashup web page using knowledge service)](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#2-to-create-home-page)
+3. [To Design About and Contact Page](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#3-to-design-about-and-contact-page)
+4. [Good User Interface](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#4-user-interface)
+5. [Do Quality Check](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#5-quality-check)
+6. [To Create GitHub Repository](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#6-to-create-github-repository)
+7. [Use ZenHub for issues and icrements](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#7-zenhub-tool)
+8. [Create Wiki page](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#8-create-wiki-page)
+9. [design a class diagram](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#9-creatly-tool)
 ### Design and Screenshots/Code Snapshots
 #### 1. Login and Register Page
 We have used OAuth 2.0 service from [Google](https://developers.google.com/identity/protocols/OAuth2) and [Facebook](https://developers.facebook.com/docs/facebook-login/web/) to login into home page.
 ##### Login Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/login.PNG)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/login_page.PNG)
 ##### Using Google OAuth
 ```
 $scope.googleLogin = function () {
@@ -110,6 +110,7 @@ $scope.getResult = function () {
 We have made a good design of the HTML pages using CSS3.
 #### 5. Quality Check
 We did quality check on JavaScript codes using [JSLint tool](http://jslint.com/).
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/report.JPG)
 #### 6. To Create GitHub Repository
 * Created a repository as ["CS5551_Team_4_2_LabAssignments"](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments).
 * Created two directories in github as [Source](CS5551_Team_4_2_LabAssignments/source) and [Documentation](CS5551_Team_4_2_LabAssignments/documentation).
