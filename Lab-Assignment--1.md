@@ -84,8 +84,24 @@ $scope.facebookLogin = function () {
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/signup_page.png)
 ##### using HTML 5 Localstorage
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/localstorage.png)
-#### 2. [To Create Home Page]()
-Create a home Mashup page using web services from provided knowledge services.
+#### 2. To Create Home Page
+We have created a Mashup page using [Google Knowledge Graphs](https://developers.google.com/knowledge-graph/)
+##### Home Page
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page.png)
+##### Home Page Result 1
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_1.png)
+##### Home Page Result 2
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_2.png)
+##### Google API code
+```
+$scope.getResult = function () {
+        let search_word = document.getElementById("search-word").value;
+        let url_part_1 = "https://kgsearch.googleapis.com/v1/entities:search?query=";
+        let url_part_2 = "&key=YOUR-API-KEY&limit=1&indent=True";
+        $http.get(url_part_1 + search_word + url_part_2).then(function (response) {
+     }
+}
+```
 #### 3. [To Design About and Contact Page]()
 * About page : Description about the project.
 * Contact page : To display team information and link github lab assignment repository.
