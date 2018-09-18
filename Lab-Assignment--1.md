@@ -127,7 +127,7 @@ We did quality check on JavaScript codes using [JSLint tool](http://jslint.com/)
 Create wiki page in our repository.
 #### 9. Creatly Tool
 Created a class diagram for school library system using Creatly tool.
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/analytic_graph.PNG)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/class_diagram.JPG)
 ### Video
 Link to code execution - [here](https://youtu.be/SfgyHOpP70A)
 ### Contribution By
