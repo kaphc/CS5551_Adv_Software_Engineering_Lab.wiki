@@ -105,7 +105,7 @@ $scope.getResult = function () {
 ```
 #### 3. To Design About and Contact Page
 ##### Contact Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_1.PNG)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/contact_page.PNG)
 #### 4. User Interface
 We have made a good design of the HTML pages using CSS3.
 #### 5. Quality Check
