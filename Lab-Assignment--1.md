@@ -8,49 +8,27 @@
 * Name : Kavin Kumar Arumugam
 * Class id : 63
 ### Objective
-#### 1. To Create a Mashup page
-Create a web mashup page with the following features
-* OAuth login.
-* login and register using HTML 5 - local storage.
-* Home page with at least one service from provided knowledge services.
-* About page - Description about the project.
-* Contact page - Team contact information.
-* Good design of pages by using CSS3, JQuery, Bootstrap etc.,
-* Code quality check using JSLint tool.
-#### 2. To draw class diagram
-Draw the class diagram for school library system.
-### Design and Implementation
-1. Created login HTML page with following features
-* Register - User can register his details with credentials and it is stored using HTML 5 LocalStorage.
-* Login - Registered users can login here by providing correct credentials.
-* Login using OAuth client - to be filled
-2. Created home page with following features
-* Search engine - Created a search engine using (Google Knowledge Graph)[https://developers.google.com/knowledge-graph/] to display about the searched word.
-* About page - Designed a about page to describe the design of our project.
-* Contact page - Designed contact page to display team details and github link to the source code.
-* My profile page - Created profile page to show the details about the logged in user.
-### Screenshots
-#### Login Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/documentation/login_page.PNG)
-#### Registration Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/documentation/registration_page.PNG)
-#### HTML 5 LocalStorage
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/documentation/html_localstorage.PNG)
-#### OAuth signin
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/documentation/to be filled.PNG)
-#### Home Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/documentation/home_page.PNG)
-#### About Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/documentation/about_page.PNG)
-#### Contact Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/documentation/contact_page.PNG)
-#### Profile Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/documentation/login_page.PNG)
-### Video
-To play code execution click - (here)[to be filled] 
-### Code Snapshots
-
-
-
+#### 1. **[To Create Login and Register Page](#login-register-page)**
+* Use OAuth login and registration to sigin.
+* Use HTML 5 local storage to register.
+#### 2. **[To Create Home Page](#home-page)**
+Create a home Mashup page using web services from provided knowledge services.
+#### 3. **[To Design About and Contact Page](#about-home-page)**
+* About page : Description about the project.
+* Contact page : To display team information and link github lab assignment repository.
+#### 4. **[User Interface
+To make a good design of the HTML pages using CSS3, JQuery etc.
+#### 5. **[Quality Check
+Do quality check on JavaScript codes using JSLint tool.
+#### 6. **[To Create GitHub Repository
+* Create a repository as "CS5551_teamname_labassignments".
+* Create two directories in github as Source and Documentation.
+#### 7. **[Create ZenHub Tool Account
+Create a board and make the project into three iterations, make at least 5 tasks and show the analytics graph.
+#### 8. **[Create Wiki page
+#### 9. **[Creatly Tool](#)**
+Design a class diagram for school library system using Creatly Tool.
+### Design and Screenshots/Code Snapshots
+#### OAuth Login
 
 
