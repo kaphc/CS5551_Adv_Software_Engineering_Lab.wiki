@@ -8,10 +8,10 @@
 * Name : Kavin Kumar Arumugam
 * Class id : 63
 ### Objective
-#### 1. **[To Create Login and Register Page](#login-register-page)**
+#### 1. [To Create Login and Register Page](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#1-to-create-login-and-register-page)
 * Use OAuth login and registration to sigin.
 * Use HTML 5 local storage to register.
-#### 2. **[To Create Home Page](#home-page)**
+#### 2. [To Create Home Page]()
 Create a home Mashup page using web services from provided knowledge services.
 #### 3. **[To Design About and Contact Page](#about-home-page)**
 * About page : Description about the project.
