@@ -14,7 +14,7 @@
 4. [Good User Interface](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#4-user-interface)
 5. [Do Quality Check](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#5-quality-check)
 6. [To Create GitHub Repository](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#6-to-create-github-repository)
-7. [Use ZenHub for issues and icrements](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#7-zenhub-tool)
+7. [Use ZenHub for issues and increments](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#7-zenhub-tool)
 8. [Create Wiki page](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#8-create-wiki-page)
 9. [design a class diagram](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#9-creatly-tool)
 ### Design and Screenshots/Code Snapshots
