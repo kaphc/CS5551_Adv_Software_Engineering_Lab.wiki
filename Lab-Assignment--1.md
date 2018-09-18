@@ -81,17 +81,18 @@ $scope.facebookLogin = function () {
     };
 ```
 ##### Registeration Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/signup_page.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/signup_page.PNG)
 ##### using HTML 5 Localstorage
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/localstorage.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/localstorage.PNG
+)
 #### 2. To Create Home Page
 We have created a Mashup page using [Google Knowledge Graphs](https://developers.google.com/knowledge-graph/)
 ##### Home Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page.PNG)
 ##### Home Page Result 1
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_1.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_1.PNG)
 ##### Home Page Result 2
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_2.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_2.PNG)
 ##### Google API code
 ```
 $scope.getResult = function () {
@@ -104,7 +105,7 @@ $scope.getResult = function () {
 ```
 #### 3. To Design About and Contact Page
 ##### Contact Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_1.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_1.PNG)
 #### 4. User Interface
 We have made a good design of the HTML pages using CSS3.
 #### 5. Quality Check
@@ -114,18 +115,18 @@ We did quality check on JavaScript codes using [JSLint tool](http://jslint.com/)
 * Created two directories in github as [Source](CS5551_Team_4_2_LabAssignments/source) and [Documentation](CS5551_Team_4_2_LabAssignments/documentation).
 #### 7. ZenHub Tool 
 ##### Zenhub Board
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_board.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_board.PNG)
 ##### Zenhub Increments
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_increments.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_increments.PNG)
 ##### Zenhub Issues
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_issues.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_issues.PNG)
 ##### Zenhub Analytic Graph
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/analytic_graph.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/analytic_graph.PNG)
 #### 8. Create Wiki page
 Create wiki page in our repository.
 #### 9. Creatly Tool
 Created a class diagram for school library system using Creatly tool.
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/analytic_graph.png)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/analytic_graph.PNG)
 ### Video
 Link to code execution - [here](https://youtu.be/SfgyHOpP70A)
 ### Contribution By
