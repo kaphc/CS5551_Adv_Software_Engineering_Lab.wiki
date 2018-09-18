@@ -18,10 +18,10 @@
 8. [Create Wiki page]()
 9. [design a class diagram]()
 ### Design and Screenshots/Code Snapshots
-#### 1. [Login and Register Page](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment--1#oauth-login)
+#### 1. Login and Register Page
 We have used OAuth 2.0 service from [Google](https://developers.google.com/identity/protocols/OAuth2) and [Facebook](https://developers.facebook.com/docs/facebook-login/web/) to login into home page.
-##### Home Page
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page.PNG)
+##### Login Page
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/login.PNG)
 ##### Using Google OAuth
 ```
 $scope.googleLogin = function () {
