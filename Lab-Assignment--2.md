@@ -21,5 +21,10 @@
 #### Android App (Part-1)
 ##### Login Activity and Register Activity using Firebase
 We have used [firebase](https://firebase.google.com/docs/database/) for user authentication where a new user can register a account using a email id and password and an existing user can login using their credentials.
-1. Firebase user authentication
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_2/documentation/firebase_authentication.PNG)
+1. Code Snapshot
+code to login a user using firebase
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/firebase_login_code.PNG)
+code to register a user using firebase
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/firebase_register_code.PNG)
+2. Firebase user authentication
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/firebase_authentication.PNG)
