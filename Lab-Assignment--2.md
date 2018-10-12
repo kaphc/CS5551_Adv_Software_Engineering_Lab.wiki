@@ -19,7 +19,7 @@
 4. Analyze the performance of the page using [YSlow](http://yslow.org/)
 ### Design and Screenshots/Code Snapshots
 #### Android App (Part-1)
-##### Login Activity and Register Activity using Firebase
+#### Login Activity and Register Activity using Firebase
 We have used [firebase](https://firebase.google.com/docs/database/) for user authentication where a new user can register a account using a email id and password and an existing user can login using their credentials.
 1. Code Snapshot:
 code to login a user using firebase
@@ -29,14 +29,14 @@ code to register a user using firebase
 2. Firebase user authentication:
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/firebase_authentication.PNG)
 3. Screenshots from the app:
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/login_and_register.PNG)
-##### Using a Machine Learning API from the [list](https://www.kdnuggets.com/2017/02/machine-learning-data-science-apis-updated.html)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/login_and_register.png)
+#### Using a Machine Learning API from the [list](https://www.kdnuggets.com/2017/02/machine-learning-data-science-apis-updated.html)
 We have used [Google Cloud Vision Text Recognizer](https://developers.google.com/android/reference/com/google/android/gms/vision/text/TextRecognizer). It is a machine learning algorithm to detect text shown in the camera.
 1. Code Snapshot:
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/google_text_recognizer.PNG)
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/google_text_recognizer.png)
 2. Screenshots from the app:
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/text_recognizer.PNG)
-##### Add a Hardware Feature:
+#### Add a Hardware Feature:
 We have added camera to get the text shown in them.
 1. Code Snapshot:
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/camera_code.PNG)
