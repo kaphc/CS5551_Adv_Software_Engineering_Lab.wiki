@@ -17,4 +17,9 @@
 2. State three unit test cases for the Web Mashup page.
 3. Add a [Cordova Plugin](https://cordova.apache.org/plugins/).
 4. Analyze the performance of the page using [YSlow](http://yslow.org/)
-
+### Design and Screenshots/Code Snapshots
+#### Android App (Part-1)
+##### Login Activity and Register Activity using Firebase
+We have used [firebase](https://firebase.google.com/docs/database/) for user authentication where a new user can register a account using a email id and password and an existing user can login using their credentials.
+1. Firebase user authentication
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_2/documentation/firebase_authentication.PNG)
