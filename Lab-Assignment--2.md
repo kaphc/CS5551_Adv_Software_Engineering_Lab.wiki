@@ -34,9 +34,28 @@ code to register a user using firebase
 We have used [Google Cloud Vision Text Recognizer](https://developers.google.com/android/reference/com/google/android/gms/vision/text/TextRecognizer). It is a machine learning algorithm to detect text shown in the camera.
 ##### Code Snapshot:
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/google_text_recognizer.PNG)
-Screenshots from the app:
+##### Screenshots from the app:
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/text_recognizer.png)
 #### 3. Add a Hardware Feature:
 We have added camera to get the text shown in them.
 ##### Code Snapshot:
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/camera_code.PNG)
+#### Ionic App
+<to be filled>
+### Zenhub Tool
+![]()
+#### Zenhub Board
+![]()
+#### Zenhub Issues
+![]()
+#### Zenhub Analytic Graph
+![]()
+### Video
+Link to code execution - [here](<to be filled>)
+### Contribution By
+#### Rahul Reddy Yerva
+* <to be filled>
+#### Kavin Kumar Arumugam
+* Implemented Login and Register Activity in Android using Firebase Authentication.
+* Used Google Cloud Text Recognizer Vision API to do text recognition from the camera.
+* Added camera source to the android app. 
