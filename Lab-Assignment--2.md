@@ -41,20 +41,10 @@ We have added camera to get the text shown in them.
 ##### Code Snapshot:
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/camera_code.PNG)
 #### Ionic App
-<to be filled>
-### Zenhub Tool
-![]()
-#### Zenhub Board
-![]()
-#### Zenhub Issues
-![]()
-#### Zenhub Analytic Graph
-![]()
-### Video
-Link to code execution - [here](<to be filled>)
+fill here
 ### Contribution By
 #### Rahul Reddy Yerva
-* <to be filled>
+* fill here
 #### Kavin Kumar Arumugam
 * Implemented Login and Register Activity in Android using Firebase Authentication.
 * Used Google Cloud Text Recognizer Vision API to do text recognition from the camera.
