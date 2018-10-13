@@ -40,12 +40,60 @@ We have used [Google Cloud Vision Text Recognizer](https://developers.google.com
 We have added camera to get the text shown in them.
 ##### Code Snapshot:
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/camera_code.PNG)
-#### Ionic App
-fill here
+#### Mashup App (IONIC) (Part-2)
+#### 1. Youtube Video Player (using youtube API and youtube cordova plugin)
+### Approach:-
+Here, we have used youtube API (https://www.googleapis.com/youtube/v3/search) and youtubevideoplayer cordova plugin-in to play some random videos on youtube.
+
+### Code Explanation:-
+Below is the html file for video search application. On click function is called,when we click on the particular video as play(result.id.videoId).
+
+
+Here , we have imported youtubevideoplayer module in videosearch.ts and called the youtube API for getting the result.
+
+
+### Screenshots:-
+
+Below is the Video player home page
+
+Output page, when we search for "Cristiano Ronaldo"
+
+Output Page, when we search for "UMKC"
+
+
+#### 2. Facedetection App using Machine Learning (IONIC):-
+
+### Approach:- 
+We have used [firebase](https://firebase.google.com/docs/database/) to save the image taken and the URL is passed into Microsoft Azure Face detection web service to get the result Age and Gender of a person. 
+
+### Code Explanation:-
+
+Below is the facedetection html page.
+
+Below is the spec.ts file for face detection.Here I have configured firebase , so that the image taken can be stored in the firebase database.
+
+Below is the .ts file for face detection. here we have called two function takephoto() to capture the photo and sending it to firebase and then extracting the URL, sending it to microsoft azure web service.
+
+
+Required Screenshots:-
+
+Home Page:-
+
+
+Output Page:-
+
+
+
 ### Contribution By
 #### Rahul Reddy Yerva
-* fill here
+* Implemented youtube video search app using Youtube API and youtube cordova plugin.
+* Implemented Face detection App using Microsoft Azure Face Detection API and Cordova Camera Plugin.
+
 #### Kavin Kumar Arumugam
 * Implemented Login and Register Activity in Android using Firebase Authentication.
 * Used Google Cloud Text Recognizer Vision API to do text recognition from the camera.
 * Added camera source to the android app. 
+
+
+
+
