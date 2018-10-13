@@ -48,17 +48,26 @@ Here, we have used youtube API (https://www.googleapis.com/youtube/v3/search) an
 ### Code Explanation:-
 Below is the html file for video search application. On click function is called,when we click on the particular video as play(result.id.videoId).
 
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Video_Search_HTML.JPG)
 
 Here , we have imported youtubevideoplayer module in videosearch.ts and called the youtube API for getting the result.
+
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Videosearch_ts.JPG)
 
 
 ### Screenshots:-
 
 Below is the Video player home page
 
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/VideosearchHome.jpeg)
+
 Output page, when we search for "Cristiano Ronaldo"
 
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Videosearch_Output1.jpeg)
+
 Output Page, when we search for "UMKC"
+
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Videosearch_Output2.jpeg)
 
 
 #### 2. Facedetection App using Machine Learning (IONIC):-
@@ -70,19 +79,31 @@ We have used [firebase](https://firebase.google.com/docs/database/) to save the 
 
 Below is the facedetection html page.
 
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_html.JPG)
+
 Below is the spec.ts file for face detection.Here I have configured firebase , so that the image taken can be stored in the firebase database.
+
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_spec_ts.JPG)
 
 Below is the .ts file for face detection. here we have called two function takephoto() to capture the photo and sending it to firebase and then extracting the URL, sending it to microsoft azure web service.
 
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_ts1.JPG)
+
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_ts2.JPG)
+
+App.module.ts file output:-
+
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/App_module.JPG)
+
+App.component.ts file output:-
+
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/App_component_ts.JPG)
 
 Required Screenshots:-
 
-Home Page:-
-
-
 Output Page:-
 
-
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_App_Output.jpeg)
 
 ### Contribution By
 #### Rahul Reddy Yerva
