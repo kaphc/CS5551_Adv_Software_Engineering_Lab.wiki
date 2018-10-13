@@ -105,6 +105,9 @@ Output Page:-
 
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_App_Output.jpeg)
 
+### Zenhub Tool
+![](hhttps://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/burndown_chart.PNG)
+
 ### Contribution By
 #### Rahul Reddy Yerva
 * Implemented youtube video search app using Youtube API and youtube cordova plugin.
