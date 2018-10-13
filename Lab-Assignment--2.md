@@ -118,6 +118,8 @@ Output Page:-
 * Used Google Cloud Text Recognizer Vision API to do text recognition from the camera.
 * Added camera source to the android app. 
 
+**Youtube URL:** https://youtu.be/qEu2W_dNf4c
+
 
 
 
