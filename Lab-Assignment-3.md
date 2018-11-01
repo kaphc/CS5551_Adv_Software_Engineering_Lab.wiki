@@ -7,11 +7,12 @@
 #### Member 2
 * Name : Kavin Kumar Arumugam
 * Class id : 63
+### link : [https://ase5551-lab-3.herokuapp.com/](https://ase5551-lab-3.herokuapp.com/)
 ### Objective
-1. [To Create a database in MongoDB and store data related to the application]()
-2. [To implement CRUD operations by using REST services on MongoDB related to the application]()
-3. [Add a node module related to the application]()
-4. [Design good user interface]()
+1. [To Create a database in MongoDB and store data related to the application](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment-3#1-database-connection-and-login-register-activity)
+2. [To implement CRUD operations by using REST services on MongoDB related to the application](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment-3#2-to-perform-crud-operations)
+3. [Add a node module related to the application](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment-3#3-add-a-node-module)
+4. [Design good user interface](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/wiki/Lab-Assignment-3#4-we-have-also-designed-good-ui-in-all-the-modules)
 ### Design and Screenshots/Code Snapshots
 #### 1. Database connection and login, register activity
 We have used [mlab](https://mlab.com) for database connection to store user details and performed login action and register action. We have also validated the actions and made alert messages from the server side.
@@ -47,12 +48,16 @@ We have used [socket.io](https://socket.io/) node module to the application wher
 ##### Chat box with group message
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/chat_box_3.PNG)
 #### 4. We have also designed good UI in all the modules
+#### 5. Heroku Deployment
+We have also deployed our application in heroku
+link : [https://ase5551-lab-3.herokuapp.com/](https://ase5551-lab-3.herokuapp.com/)
 ### Video
 Link to code execution - [here]()
 ### Contribution By
 #### Rahul Reddy Yerva
 * Created mongodb database collection.
 * Added REST service functionality.
+* Heroku deployment
 #### Kavin Kumar Arumugam
 * Added socket.io node module
 * Wiki page creation and documentation
