@@ -12,8 +12,8 @@ Creating a Web application along with MongoDB connection using MEAN stack Framew
 
 ### Design and Screenshots/Code Snapshots
 #### 
-#### 1. Creating a MongoDB connection and 
-We have used [firebase](https://firebase.google.com/docs/database/) for user authentication where a new user can register a account using a email id and password and an existing user can login using their credentials.
+#### 1. Creating a MongoDB connection and storing user details
+We have created a MLAB account and configured MongoDB connection.
 ##### Code Snapshot:
 code to login a user using firebase
 ![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/firebase_login_code.PNG)
