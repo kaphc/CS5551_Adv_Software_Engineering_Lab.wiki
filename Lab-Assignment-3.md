@@ -56,10 +56,10 @@ link : [https://ase5551-lab-3.herokuapp.com/](https://ase5551-lab-3.herokuapp.co
 
 Burndown Charts:-
 
-https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/BurndownCharts.PNG
-Contributors Chart:
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/BurndownCharts.PNG)
 
-https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/Contributors.PNG
+Contributors Chart:
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/Contributors.PNG?raw=true)
 ### Video
 Link to code execution - [here](https://youtu.be/TSZYJBixTrI)
 ### Contribution By
