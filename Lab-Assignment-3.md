@@ -1,4 +1,4 @@
-## Create a WEB Application and Deploying in Cloud
+## Mean Stack
 ### Contributors
 #### Team : 4-2
 #### Member 1
@@ -8,111 +8,171 @@
 * Name : Kavin Kumar Arumugam
 * Class id : 63
 ### Objective
-Creating a Web application along with MongoDB connection using MEAN stack Framework and deploying it onto Heroku cloud Platform.
-
+1. [To Create a database in MongoDB and store data related to the application]()
+2. [To implement CRUD operations by using REST services on MongoDB related to the application]()
+3. [Add a node module related to the application]()
+4. [Design good user interface]()
 ### Design and Screenshots/Code Snapshots
-#### 
-#### 1. Creating a MongoDB connection and storing user details
-We have created a MLAB account and configured MongoDB connection.
-##### Code Snapshot:
-code to login a user using firebase
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/firebase_login_code.PNG)
-code to register a user using firebase
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/firebase_register_code.PNG)
-##### Firebase user authentication:
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/firebase_authentication.PNG)
-##### Screenshots from the app:
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/login_and_register.png)
-#### 2. Using a Machine Learning API from the [list](https://www.kdnuggets.com/2017/02/machine-learning-data-science-apis-updated.html)
-We have used [Google Cloud Vision Text Recognizer](https://developers.google.com/android/reference/com/google/android/gms/vision/text/TextRecognizer). It is a machine learning algorithm to detect text shown in the camera.
-##### Code Snapshot:
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/google_text_recognizer.PNG)
-##### Screenshots from the app:
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/text_recognizer.png)
-#### 3. Add a Hardware Feature:
-We have added camera to get the text shown in them.
-##### Code Snapshot:
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/camera_code.PNG)
-#### Mashup App (IONIC) (Part-2)
-#### 1. Youtube Video Player (using youtube API and youtube cordova plugin)
-### Approach:-
-Here, we have used youtube API (https://www.googleapis.com/youtube/v3/search) and youtubevideoplayer cordova plugin-in to play some random videos on youtube.
-
-### Code Explanation:-
-Below is the html file for video search application. On click function is called,when we click on the particular video as play(result.id.videoId).
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Video_Search_HTML.JPG)
-
-Here , we have imported youtubevideoplayer module in videosearch.ts and called the youtube API for getting the result.
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Videosearch_ts.JPG)
-
-
-### Screenshots:-
-
-Below is the Video player home page
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/VideosearchHome.jpeg)
-
-Output page, when we search for "Cristiano Ronaldo"
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Videosearch_Output1.jpeg)
-
-Output Page, when we search for "UMKC"
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Videosearch_Output2.jpeg)
+#### 1. Database connection and login, register activity
+We have used [mlab](https://mlab.com) for database connection to store user details and performed login action and register action. We have also validated the actions and made alert messages from the server side.
+##### mlab collection
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/mlab.PNG)
+##### mlab connection code
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/database_connection_code.PNG)
+##### Login Page
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/login_page.PNG)
+##### Login Page with Validation
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/login_page_with_validation.PNG)
+##### Signup Page
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/signup_page.PNG)
+##### Signup Page with Validation
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/signup_page_with_validation.PNG)
+#### 2. To perform CRUD operations
+##### Call from client
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/client_api_call.PNG)
+#####  Routes Code
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/routes_code.PNG)
+##### Server Code
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/server_code.PNG)
+#### 3. Add a node module
+We have used [socket.io](https://socket.io/) node module to the application where users can have a group chat among them.
+##### Chat box
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/chat_box_1.PNG)
+##### Chat box with typing message
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/chat_box_2.PNG)
+##### Signup Page
+![]()
+##### Signup Page
+![]()
+##### Signup Page
+![]()
+##### Signup Page
+![]()
+##### Signup Page
+![]()
+##### Signup Page
+![]()
 
 
-#### 2. Facedetection App using Machine Learning (IONIC):-
 
-### Approach:- 
-We have used [firebase](https://firebase.google.com/docs/database/) to save the image taken and the URL is passed into Microsoft Azure Face detection web service to get the result Age and Gender of a person. 
 
-### Code Explanation:-
 
-Below is the facedetection html page.
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_html.JPG)
-
-Below is the spec.ts file for face detection.Here I have configured firebase , so that the image taken can be stored in the firebase database.
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_spec_ts.JPG)
-
-Below is the .ts file for face detection. here we have called two function takephoto() to capture the photo and sending it to firebase and then extracting the URL, sending it to microsoft azure web service.
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_ts1.JPG)
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_ts2.JPG)
-
-App.module.ts file output:-
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/App_module.JPG)
-
-App.component.ts file output:-
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/App_component_ts.JPG)
-
-Required Screenshots:-
-
-Output Page:-
-
-![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Ionic-part2/Photos/Facedetection_App_Output.jpeg)
-
-### Zenhub Tool
-![](hhttps://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-2/Documentation/burndown_chart.PNG)
-
+```
+$scope.googleLogin = function () {
+        var params = {
+            'clientid': YOUR-API-KEY,
+            'cookiepolicy': 'single_host_origin',
+            'callback': function (result) {
+                if (result['status']['signed_in']) {
+                    // location.href = "home_page.html";
+                    var request = gapi.client.plus.people.get(
+                        {
+                            'userId': 'me'
+                        }
+                    );
+                    request.execute(function (resp) {
+                        $scope.$apply(function () {
+                            $scope.gmail.username = resp.displayName;
+                            $scope.gmail.email = resp.emails[0].value;
+                            $scope.g_image = resp.image.url;
+                            localStorage.setItem("logged_user", "{" +
+                                "\"name\":\"" + resp.displayName +
+                                "\",\"email\":\"" + resp.emails[0].value +
+                                "\",\"image\":\"" + resp.image.url +
+                                "\"}");
+                        })
+                    })
+                }
+            },
+            'approvalprompt': 'force',
+            'scope': 'https://www.googleapis.com/auth/plus.login https://www.googleapis.com/auth/plus.profile.emails.read'
+        };
+        gapi.auth.signIn(params);
+   };
+```
+##### Using Facebook OAuth 
+```
+$scope.facebookLogin = function () {
+        FB.login(function (response) {
+            if (response.authResponse) {
+                FB.api('/me', 'GET', {fields: 'email, first_name, name, id, picture'}, function (response) {
+                    $scope.$apply(function () {
+                        $scope.facebook.username = response.name;
+                        $scope.facebook.email = response.email;
+                        $scope.fb_image = response.picture.data.url;
+                        localStorage.setItem("logged_user", "{" +
+                            "\"name\":\"" + response.name +
+                            "\",\"email\":\"" + response.email +
+                            "\",\"image\":\"" + response.picture.data.url +
+                            "\"}");
+                    });
+                })
+            }
+        }, {
+            scope: 'email, user_likes',
+            return_scopes: true
+        })
+    };
+```
+##### Registeration Page
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/signup_page.PNG)
+##### using HTML 5 Localstorage
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/localstorage.PNG
+)
+#### 2. To Create Home Page
+We have created a Mashup page using [Google Knowledge Graphs](https://developers.google.com/knowledge-graph/)
+##### Home Page
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page.PNG)
+##### Home Page Result 1
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_1.PNG)
+##### Home Page Result 2
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/home_page_result_2.PNG)
+##### Google API code
+```
+$scope.getResult = function () {
+        let search_word = document.getElementById("search-word").value;
+        let url_part_1 = "https://kgsearch.googleapis.com/v1/entities:search?query=";
+        let url_part_2 = "&key=YOUR-API-KEY&limit=1&indent=True";
+        $http.get(url_part_1 + search_word + url_part_2).then(function (response) {
+     }
+}
+```
+#### 3. To Design About and Contact Page
+##### Contact Page
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/contact_us_page.PNG)
+##### About Page
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/about_us_page.PNG)
+#### 4. User Interface
+We have made a good design of the HTML pages using CSS3.
+#### 5. Quality Check
+We did quality check on JavaScript codes using [JSLint tool](http://jslint.com/).
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/report.JPG)
+#### 6. To Create GitHub Repository
+* Created a repository as ["CS5551_Team_4_2_LabAssignments"](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments).
+* Created two directories in github as [Source](CS5551_Team_4_2_LabAssignments/source) and [Documentation](CS5551_Team_4_2_LabAssignments/documentation).
+#### 7. ZenHub Tool 
+##### Zenhub Board
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_board.PNG)
+##### Zenhub Increments
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_increments.PNG)
+##### Zenhub Issues
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/zen_hub_issues.PNG)
+##### Zenhub Analytic Graph
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/analytic_graph.PNG)
+#### 8. Create Wiki page
+Create wiki page in our repository.
+#### 9. Creatly Tool
+Created a class diagram for school library system using Creatly tool.
+![](https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab_Assignment_1/documentation/class_diagram.jpg)
+### Video
+Link to code execution - [here](https://youtu.be/SfgyHOpP70A)
 ### Contribution By
 #### Rahul Reddy Yerva
-* Implemented youtube video search app using Youtube API and youtube cordova plugin.
-* Implemented Face detection App using Microsoft Azure Face Detection API and Cordova Camera Plugin.
-
+* Created Login page (using OAuth client) and Register Page (using HTML 5 storage)
+* JavaScript Quality Check
+* Class diagram for school management system
 #### Kavin Kumar Arumugam
-* Implemented Login and Register Activity in Android using Firebase Authentication.
-* Used Google Cloud Text Recognizer Vision API to do text recognition from the camera.
-* Added camera source to the android app. 
-
-**Youtube URL:** https://youtu.be/qEu2W_dNf4c
-
-
-
-
+* Created Home Page (a Mashup web page using knowledge service)
+* Designed About and Contact Page
+* Wiki page creation and documentation
+* Integration of over all application
