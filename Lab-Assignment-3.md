@@ -51,6 +51,15 @@ We have used [socket.io](https://socket.io/) node module to the application wher
 #### 5. Heroku Deployment
 We have also deployed our application in heroku
 link : [https://ase5551-lab-3.herokuapp.com/](https://ase5551-lab-3.herokuapp.com/)
+
+### **Zenhub Tool**
+
+Burndown Charts:-
+
+https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/BurndownCharts.PNG
+Contributors Chart:
+
+https://github.com/kaphc/CS5551_Team_4_2_LabAssignments/blob/master/Lab-Assignment-3/Documentation/Contributors.PNG
 ### Video
 Link to code execution - [here](https://youtu.be/TSZYJBixTrI)
 ### Contribution By
